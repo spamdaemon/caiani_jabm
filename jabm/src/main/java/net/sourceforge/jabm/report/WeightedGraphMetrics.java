@@ -1,15 +1,12 @@
 package net.sourceforge.jabm.report;
 
 import java.util.ArrayList;
-import java.util.Collections;
 import java.util.HashMap;
-import java.util.LinkedList;
 import java.util.Map;
 
 import net.sourceforge.jabm.agent.Agent;
 import net.sourceforge.jabm.event.SimEvent;
 import net.sourceforge.jabm.event.SimulationEvent;
-import net.sourceforge.jabm.util.HashCodeComparator;
 
 import org.apache.commons.collections15.Transformer;
 import org.apache.commons.math3.stat.descriptive.SummaryStatistics;

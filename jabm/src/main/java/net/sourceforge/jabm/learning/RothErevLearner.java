@@ -274,10 +274,6 @@ public class RothErevLearner extends AbstractLearner implements
 		this.s1 = s1;
 	}
 
-	private static int sign(double value) {
-		return (new Double(value)).compareTo(new Double(0));
-	}
-
 	public void dumpState(DataWriter out) {
 		for (int i = 0; i < k; i++) {
 			out.newData(probabilities.getProbability(i));

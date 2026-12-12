@@ -32,7 +32,7 @@ public class RandomIntegerFactoryBean extends AbstractRandomVariateFactoryBean i
 
 	@Override
 	public Integer getObject() {
-		return new Integer((int) Math.round(distribution.nextDouble()));
+		return Integer.valueOf((int) Math.round(distribution.nextDouble()));
 	}
 
 	@Override

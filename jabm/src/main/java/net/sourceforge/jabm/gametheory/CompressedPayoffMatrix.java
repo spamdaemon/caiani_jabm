@@ -33,7 +33,6 @@ import net.sourceforge.jabm.util.MathUtil;
 import net.sourceforge.jabm.util.Partitioner;
 
 import org.apache.commons.math3.stat.descriptive.StatisticalSummary;
-import org.apache.commons.math3.stat.descriptive.SummaryStatistics;
 import org.apache.log4j.Logger;
 
 import cern.jet.math.Arithmetic;

@@ -4,7 +4,6 @@ import net.sourceforge.jabm.agent.Agent;
 import net.sourceforge.jabm.event.InteractionsFinishedEvent;
 import net.sourceforge.jabm.event.SimEvent;
 import net.sourceforge.jabm.event.SimulationStartingEvent;
-import net.sourceforge.jabm.evolution.FitnessFunction;
 import net.sourceforge.jabm.report.Report;
 import org.springframework.beans.factory.annotation.Required;
 

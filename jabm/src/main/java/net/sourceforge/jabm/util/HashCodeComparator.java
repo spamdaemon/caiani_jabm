@@ -20,7 +20,7 @@ public class HashCodeComparator<T> implements Comparator<T> {
 
 	@Override
 	public int compare(T o1, T o2) {
-		return new Integer(o1.hashCode()).compareTo(new Integer(o2.hashCode()));
+		return Integer.compare(o1.hashCode(),o2.hashCode());
 	}
 
 }

@@ -92,7 +92,7 @@ public class FitnessProportionateBreeder implements Breeder {
 	public double[] cummulativeFitnesses(AgentList agents) {
 		agents.sortAgents(new Comparator<Agent>() {
 			public int compare(Agent o1, Agent o2) {
-				return new Double(getFitness(o1)).compareTo(new Double(getFitness(o2)));
+				return Double.compare(getFitness(o1),getFitness(o2));
 			}
 		});
 		double[] result = new double[agents.size()];
